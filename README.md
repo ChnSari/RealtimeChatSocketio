@@ -1,7 +1,15 @@
 
-# React Chat App with Backend (Node.js & Socket.io)
+# Realtime Chat Socketio (Node.js & Socket.io)
 
 This is a **real-time chat application** built with **React** on the frontend and **Node.js** + **Express** + **Socket.IO** on the backend. It allows users to send and receive messages instantly, with automatic scrolling for new messages. 
+
+---
+
+##  Preview
+
+<p align="center">
+  <img src="./1.png" width="100%" />
+</p>
 
 ---
  
